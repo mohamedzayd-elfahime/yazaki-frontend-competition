@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ECO Details | Yazaki</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Mobile Header -->
+        <header class="mobile-header">
+            <div class="logo-container" style="margin-bottom: 0; padding: 0;">
+                <img src="assets/yazaki-vector-logo.svg" alt="Yazaki Logo" style="height: 20px;">
+            </div>
+            <button class="theme-toggle" id="mobileThemeToggle" title="Toggle Night Mode"
+                style="margin-left: auto; margin-right: 1rem;">
+                <i class="fa-solid fa-moon light-mode-icon"></i>
+                <i class="fa-solid fa-sun dark-mode-icon"></i>
+            </button>
+            <button class="mobile-toggle" id="mobileToggle">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </header>
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo-container">
+                <img src="assets/yazaki-vector-logo.svg" alt="Yazaki Logo">
+            </div>
+            <nav class="nav-menu">
+                <div class="nav-item">
+                    <a href="dashboard.html" class="nav-link">
+                        <i class="fa-solid fa-house"></i>
+                        <span>Dashboard</span>
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="DFC.html" class="nav-link">
+                        <i class="fa-solid fa-file-lines"></i>
+                        <span>DFC</span>
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="ECO_list.html" class="nav-link active">
+                        <i class="fa-solid fa-wrench"></i>
+                        <span>ECO</span>
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="create_dfc.html" class="nav-link">
+                        <i class="fa-solid fa-plus"></i>
+                        <span>Create DFC</span>
+                    </a>
+                </div>
+            </nav>
+            <div class="logout-container">
+                <a href="#" class="nav-link">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                    <span>Logout</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="header">
+                <button class="theme-toggle" id="themeToggle" title="Toggle Night Mode" style="margin-right: 1.5rem;">
+                    <i class="fa-solid fa-moon light-mode-icon"></i>
+                    <i class="fa-solid fa-sun dark-mode-icon"></i>
+                </button>
+                <div class="user-profile">
+                    <div class="user-info">
+                        <div class="user-name">Mohamed Zayd</div>
+                        <div class="user-email">m.elfahime@edu.umi.ac.ma</div>
+                    </div>
+                    <div class="avatar">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+                </div>
+            </header>
+
+            <section class="page-header">
+                <h1>ECO N° 1</h1>
+                <p class="subtitle">ECO Details</p>
+            </section>
+
+            <div class="card">
+                <div class="detail-row">
+                    <div class="detail-item">
+                        <span class="detail-label">Created By :</span>
+                        <span class="detail-value">Mohamed Zayd</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">N°ECO :</span>
+                        <span class="detail-value">1</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">Project :</span>
+                        <span class="detail-value">Renault</span>
+                    </div>
+                </div>
+
+                <div class="detail-row">
+                    <div class="detail-item">
+                        <span class="detail-label">Date of reception :</span>
+                        <span class="detail-value">12/12/2025 <i class="fa-solid fa-pencil edit-icon"></i></span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">N°DFC :</span>
+                        <span class="detail-value">12</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">Phase :</span>
+                        <span class="detail-value">PPC</span>
+                    </div>
+                </div>
+
+                <div class="detail-row">
+                    <div class="detail-item">
+                        <span class="detail-label">Date of application :</span>
+                        <span class="detail-value">- <i class="fa-solid fa-pencil edit-icon"></i></span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">Status :</span>
+                        <span class="detail-value">Reçue <i class="fa-solid fa-pencil edit-icon"></i></span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">Person in charge :</span>
+                        <span class="detail-value">Zayd <i class="fa-solid fa-pencil edit-icon"></i></span>
+                    </div>
+                </div>
+
+                <div class="detail-row">
+                    <div class="detail-item">
+                        <span class="detail-label">Estimated Day to apply :</span>
+                        <span class="detail-value">1/1/2026</span>
+                    </div>
+                </div>
+
+                <div style="margin-top: 2rem;">
+                    <label style="display: block; margin-bottom: 0.75rem; color: var(--text-grey);">Comment :</label>
+                    <p style="font-weight: 500; font-size: 1rem; line-height: 1.8; color: var(--text-muted);">
+                        DFC should be completed the fastest possible
+                    </p>
+                </div>
+
+                <div style="display: flex; justify-content: flex-end; margin-top: 4rem;">
+                    <button class="btn btn-primary"
+                        style="background-color: var(--color-danger); border-radius: 30px; padding: 1rem 3rem;">Export
+                        as
+                        PDF</button>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

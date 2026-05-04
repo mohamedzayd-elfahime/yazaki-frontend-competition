@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Yazaki</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Mobile Header -->
+        <header class="mobile-header">
+            <div class="logo-container" style="margin-bottom: 0; padding: 0;">
+                <img src="assets/yazaki-vector-logo.svg" alt="Yazaki Logo" style="height: 20px;">
+            </div>
+            <button class="theme-toggle" id="mobileThemeToggle" title="Toggle Night Mode"
+                style="margin-left: auto; margin-right: 1rem;">
+                <i class="fa-solid fa-moon light-mode-icon"></i>
+                <i class="fa-solid fa-sun dark-mode-icon"></i>
+            </button>
+            <button class="mobile-toggle" id="mobileToggle">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </header>
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo-container">
+                <img src="assets/yazaki-vector-logo.svg" alt="Yazaki Logo">
+            </div>
+            <nav class="nav-menu">
+                <div class="nav-item">
+                    <a href="dashboard.html" class="nav-link active">
+                        <i class="fa-solid fa-house"></i>
+                        <span>Dashboard</span>
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="DFC.html" class="nav-link">
+                        <i class="fa-solid fa-file-lines"></i>
+                        <span>DFC</span>
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="ECO_list.html" class="nav-link">
+                        <i class="fa-solid fa-wrench"></i>
+                        <span>ECO</span>
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="create_dfc.html" class="nav-link">
+                        <i class="fa-solid fa-plus"></i>
+                        <span>Create DFC</span>
+                    </a>
+                </div>
+            </nav>
+            <div class="logout-container">
+                <a href="#" class="nav-link">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                    <span>Logout</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="header">
+                <button class="theme-toggle" id="themeToggle" title="Toggle Night Mode" style="margin-right: 1.5rem;">
+                    <i class="fa-solid fa-moon light-mode-icon"></i>
+                    <i class="fa-solid fa-sun dark-mode-icon"></i>
+                </button>
+                <div class="user-profile">
+                    <div class="user-info">
+                        <div class="user-name">Mohamed Zayd</div>
+                        <div class="user-email">m.elfahime@edu.umi.ac.ma</div>
+                    </div>
+                    <div class="avatar">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+                </div>
+            </header>
+
+            <section class="page-header">
+                <h1>Dashboard</h1>
+                <p class="subtitle">Welcome back , Zayd</p>
+            </section>
+
+            <!-- Summary Cards -->
+            <div class="form-grid" style="margin-bottom: 2rem;">
+                <div class="card" style="margin-bottom: 0;">
+                    <p class="detail-label" style="font-size: 0.8rem; margin-bottom: 0.5rem;">Total DFC</p>
+                    <h2 style="font-size: 1.8rem;">128</h2>
+                </div>
+                <div class="card" style="margin-bottom: 0;">
+                    <p class="detail-label" style="font-size: 0.8rem; margin-bottom: 0.5rem;">Opened DFC</p>
+                    <h2 style="font-size: 1.8rem;">68</h2>
+                </div>
+                <div class="card" style="margin-bottom: 0;">
+                    <p class="detail-label" style="font-size: 0.8rem; margin-bottom: 0.5rem;">Closed DFC</p>
+                    <h2 style="font-size: 1.8rem;">60</h2>
+                </div>
+            </div>
+
+            <!-- Bar Chart Card -->
+            <div class="card" style="padding: 2.5rem;">
+                <h3 class="section-title" style="border: none; margin-bottom: 3rem;"> DFC Per Projet</h3>
+                <div class="chart-container">
+                    <div class="avg-line">
+                        <span class="avg-label">Avg 60</span>
+                    </div>
+                    <div class="bar-chart">
+                        <!-- Renault -->
+                        <div class="bar-group">
+                            <div class="bar" style="height: 60%;"></div>
+                            <span class="bar-label">Renault</span>
+                        </div>
+                        <!-- Tesla -->
+                        <div class="bar-group">
+                            <div class="bar" style="height: 75%;"></div>
+                            <span class="bar-label">Tesla</span>
+                        </div>
+                        <!-- Mercedes -->
+                        <div class="bar-group">
+                            <div class="bar" style="height: 50%;"></div>
+                            <span class="bar-label">Mercedes</span>
+                        </div>
+                        <!-- Bmw -->
+                        <div class="bar-group">
+                            <div class="bar" style="height: 80%;"></div>
+                            <span class="bar-label">Bmw</span>
+                        </div>
+                        <!-- Mclaren -->
+                        <div class="bar-group">
+                            <div class="bar" style="height: 65%;"></div>
+                            <span class="bar-label">Mclaren</span>
+                        </div>
+                        <!-- Dacia -->
+                        <div class="bar-group">
+                            <div class="bar" style="height: 85%;"></div>
+                            <span class="bar-label">Dacia</span>
+                        </div>
+                        <!-- Ferrari -->
+                        <div class="bar-group">
+                            <div class="bar" style="height: 70%;"></div>
+                            <span class="bar-label">Ferrari</span>
+                        </div>
+                        <!-- Audit (Highlighted) -->
+                        <div class="bar-group">
+                            <div class="bar highlight" style="height: 95%;">
+                                <span class="bar-value"
+                                    style="color: white; top: 1rem; width: 100%; text-align: center;">78</span>
+                            </div>
+                            <span class="bar-label">Audit</span>
+                        </div>
+                        <!-- Honda -->
+                        <div class="bar-group">
+                            <div class="bar" style="height: 80%;"></div>
+                            <span class="bar-label">Honda</span>
+                        </div>
+                        <!-- Toyota -->
+                        <div class="bar-group">
+                            <div class="bar" style="height: 90%;"></div>
+                            <span class="bar-label">Toyota</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Row Cards -->
+            <div class="form-grid">
+                <div class="card"
+                    style="display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-start;">
+                    <h3 class="section-title" style="border: none; width: 100%; text-align: left;">DFC Per type</h3>
+                    <div class="donut-chart-container"
+                        style="display: flex; gap: 2rem; align-items: center; width: 100%;">
+                        <div class="donut-chart">
+                            <!-- Percentages positioned relative to donut -->
+                            <span
+                                style="position: absolute; top: 20%; right: 10%; font-weight: 800; font-size: 0.9rem;">40%</span>
+                            <span
+                                style="position: absolute; bottom: 30%; right: 10%; font-weight: 800; font-size: 0.9rem;">9%</span>
+                            <span
+                                style="position: absolute; bottom: 10%; left: 30%; font-weight: 800; font-size: 0.9rem;">30%</span>
+                            <span
+                                style="position: absolute; top: 40%; left: 10%; font-weight: 800; font-size: 0.9rem;">28%</span>
+                        </div>
+                        <div class="chart-legend">
+                            <div class="legend-item"><span class="legend-color"
+                                    style="background: var(--color-primary);"></span> T 1</div>
+                            <div class="legend-item"><span class="legend-color"
+                                    style="background: var(--bg-dark);"></span> T 2</div>
+                            <div class="legend-item"><span class="legend-color"
+                                    style="background: var(--text-grey);"></span> T 3</div>
+                            <div class="legend-item"><span class="legend-color"
+                                    style="background: var(--bg-secondary);"></span> Mistake</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                    <div class="card" style="margin-bottom: 0;">
+                        <p class="detail-label" style="font-size: 0.85rem; margin-bottom: 0.75rem;">Ingoing ECOs</p>
+                        <h2 style="font-size: 1.8rem;">45</h2>
+                    </div>
+                    <div class="card" style="margin-bottom: 0;">
+                        <p class="detail-label" style="font-size: 0.85rem; margin-bottom: 0.75rem;">Mean Of Reception
+                            Time</p>
+                        <h2 style="font-size: 1.8rem;">8 days</h2>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

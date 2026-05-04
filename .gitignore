@@ -1,0 +1,29 @@
+# Ignore everything by default so the repository only publishes the competition frontend.
+*
+
+# Repository metadata and documentation.
+!.gitignore
+!README.md
+!docs/
+!docs/**
+
+# GitHub workflow files.
+!.github/
+!.github/**
+
+# Frontend submission.
+!ui/
+!ui/static/
+!ui/static/**
+!ui/*.pdf
+
+# Keep generated or local-only artifacts out of GitHub.
+ui/static.zip
+**/__pycache__/
+*.pyc
+.env
+.venv/
+yazaki.sql
+app/
+requirements*.txt
+pyproject.toml

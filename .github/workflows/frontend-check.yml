@@ -1,0 +1,30 @@
+name: Frontend check
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+jobs:
+  validate-static-frontend:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Verify frontend submission files
+        run: |
+          test -f ui/static/login.html
+          test -f ui/static/dashboard.html
+          test -f ui/static/css/style.css
+          test -f ui/static/js/script.js
+          test -f ui/static/assets/yazaki-vector-logo.svg
+
+      - name: Ensure backend and secrets are not tracked
+        run: |
+          ! git ls-files | grep -E '^(\.env|\.venv/|app/|yazaki\.sql|requirements.*\.txt|pyproject\.toml)$'
+
+      - name: List published files
+        run: git ls-files
